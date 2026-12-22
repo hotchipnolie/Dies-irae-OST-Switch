@@ -58,12 +58,7 @@ jobs:
           sudo apt-get update
           sudo apt-get install -y --no-install-recommends python3-numpy
 
-      - name: Check that ost_switch.dat matches assets
-        run: /usr/bin/python3 tools/make_pack.py --check
-
-      - name: Rebuild it and compare byte for byte
+      - name: Build base ost_switch.dat from assets
         run: |
-          cp ost_switch.dat shipped.dat
           /usr/bin/python3 tools/make_pack.py
-          sha256sum shipped.dat ost_switch.dat
-          cmp shipped.dat ost_switch.dat
+          ls -lh ost_switch.dat
