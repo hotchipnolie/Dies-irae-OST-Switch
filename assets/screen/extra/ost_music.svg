@@ -1,0 +1,524 @@
+<svg width="640px" height="360px" xmlns='http://www.w3.org/2000/svg' xmlns:m='' xmlns:ui=''>
+	<defs>
+		<filter id='Multiply'>
+			<feBlend mode='multiply' in2='BackgroundImage' in='SourceGraphic'/>
+		</filter>
+		<filter id='Add'>
+			<feBlend mode='screen' in2='BackgroundImage' in='SourceGraphic'/>
+		</filter>
+	</defs>
+	<g transform='scale(0.8)'>
+	<defs>
+	<image id='ostx_vn_n' x='640' y='92' width='160' height='60' xlink:href='./ostx_vn_n.png' opacity='1'/>
+	<image id='ostx_vn_c' x='640' y='92' width='160' height='60' xlink:href='./ostx_vn_c.png' opacity='1'/>
+	<image id='ostx_vn_o' x='640' y='92' width='160' height='60' xlink:href='./ostx_vn_c.png' opacity='0.5' filter='url(#Add)'/>
+	<image id='ostx_an_n' x='812' y='92' width='160' height='60' xlink:href='./ostx_an_n.png' opacity='1'/>
+	<image id='ostx_an_c' x='812' y='92' width='160' height='60' xlink:href='./ostx_an_c.png' opacity='1'/>
+	<image id='ostx_an_o' x='812' y='92' width='160' height='60' xlink:href='./ostx_an_c.png' opacity='0.5' filter='url(#Add)'/>
+	<image id='prev_n' x='48' y='648' width='188' height='56' xlink:href='./prev_n.png' opacity='1'/>
+	<image id='stop_n' x='244' y='648' width='188' height='56' xlink:href='./stop_n.png' opacity='1'/>
+	<image id='play_n' x='440' y='648' width='188' height='56' xlink:href='./play_n.png' opacity='1'/>
+	<image id='play_c' x='440' y='648' width='188' height='56' xlink:href='./play_c.png' opacity='1'/>
+	<image id='next_n' x='636' y='648' width='188' height='56' xlink:href='./next_n.png' opacity='1'/>
+	<image id='prev_o' x='52' y='648' width='184' height='52' xlink:href='./prev_o.png' opacity='1' filter='url(#Add)'/>
+	<image id='stop_o' x='248' y='648' width='184' height='52' xlink:href='./prev_o.png' opacity='1' filter='url(#Add)'/>
+	<image id='play_o' x='444' y='648' width='184' height='52' xlink:href='./prev_o.png' opacity='1' filter='url(#Add)'/>
+	<image id='next_o' x='640' y='648' width='184' height='52' xlink:href='./prev_o.png' opacity='1' filter='url(#Add)'/>
+	<rect id='item01' x='84' y='163' width='352' height='44' fill='' opacity='1'/>
+	<rect id='item02' x='84' y='210' width='352' height='44' fill='' opacity='1'/>
+	<rect id='item03' x='84' y='257' width='352' height='44' fill='' opacity='1'/>
+	<rect id='item04' x='84' y='304' width='352' height='44' fill='' opacity='1'/>
+	<rect id='item05' x='84' y='351' width='352' height='44' fill='' opacity='1'/>
+	<rect id='item06' x='84' y='398' width='352' height='44' fill='' opacity='1'/>
+	<rect id='item07' x='84' y='445' width='352' height='44' fill='' opacity='1'/>
+	<rect id='item08' x='84' y='492' width='352' height='44' fill='' opacity='1'/>
+	<rect id='item09' x='84' y='539' width='352' height='44' fill='' opacity='1'/>
+	<rect id='item10' x='84' y='586' width='352' height='44' fill='' opacity='1'/>
+	<rect id='item11' x='462' y='163' width='352' height='44' fill='' opacity='1'/>
+	<rect id='item12' x='462' y='210' width='352' height='44' fill='' opacity='1'/>
+	<rect id='item13' x='462' y='257' width='352' height='44' fill='' opacity='1'/>
+	<rect id='item14' x='462' y='304' width='352' height='44' fill='' opacity='1'/>
+	<rect id='item15' x='462' y='351' width='352' height='44' fill='' opacity='1'/>
+	<rect id='item16' x='462' y='398' width='352' height='44' fill='' opacity='1'/>
+	<rect id='item17' x='462' y='445' width='352' height='44' fill='' opacity='1'/>
+	<rect id='item18' x='462' y='492' width='352' height='44' fill='' opacity='1'/>
+	<rect id='item19' x='462' y='539' width='352' height='44' fill='' opacity='1'/>
+	<rect id='item20' x='462' y='586' width='352' height='44' fill='' opacity='1'/>
+	<rect id='item21' x='840' y='163' width='352' height='44' fill='' opacity='1'/>
+	<rect id='item22' x='840' y='210' width='352' height='44' fill='' opacity='1'/>
+	<rect id='item23' x='840' y='257' width='352' height='44' fill='' opacity='1'/>
+	<rect id='item24' x='840' y='304' width='352' height='44' fill='' opacity='1'/>
+	<rect id='item25' x='840' y='351' width='352' height='44' fill='' opacity='1'/>
+	<rect id='item26' x='840' y='398' width='352' height='44' fill='' opacity='1'/>
+	<rect id='item27' x='840' y='445' width='352' height='44' fill='' opacity='1'/>
+	<rect id='item28' x='840' y='492' width='352' height='44' fill='' opacity='1'/>
+	<rect id='item29' x='840' y='539' width='352' height='44' fill='' opacity='1'/>
+	<rect id='item30' x='840' y='586' width='352' height='44' fill='' opacity='1'/>
+	<rect id='item31' x='84' y='163' width='352' height='44' fill='' opacity='1'/>
+	<rect id='item32' x='84' y='210' width='352' height='44' fill='' opacity='1'/>
+	<rect id='item33' x='84' y='257' width='352' height='44' fill='' opacity='1'/>
+	<rect id='item34' x='84' y='304' width='352' height='44' fill='' opacity='1'/>
+	<rect id='item35' x='84' y='351' width='352' height='44' fill='' opacity='1'/>
+	<rect id='item36' x='84' y='398' width='352' height='44' fill='' opacity='1'/>
+	<rect id='item37' x='84' y='445' width='352' height='44' fill='' opacity='1'/>
+	<rect id='item38' x='84' y='492' width='352' height='44' fill='' opacity='1'/>
+	<rect id='item39' x='84' y='539' width='352' height='44' fill='' opacity='1'/>
+	<rect id='item40' x='84' y='586' width='352' height='44' fill='' opacity='1'/>
+	<rect id='item41' x='462' y='163' width='352' height='44' fill='' opacity='1'/>
+	<rect id='item42' x='462' y='210' width='352' height='44' fill='' opacity='1'/>
+	<rect id='item43' x='462' y='257' width='352' height='44' fill='' opacity='1'/>
+	<rect id='item44' x='462' y='304' width='352' height='44' fill='' opacity='1'/>
+	<rect id='item45' x='462' y='351' width='352' height='44' fill='' opacity='1'/>
+	<rect id='item46' x='462' y='398' width='352' height='44' fill='' opacity='1'/>
+	<rect id='item47' x='462' y='445' width='352' height='44' fill='' opacity='1'/>
+	<rect id='item48' x='462' y='492' width='352' height='44' fill='' opacity='1'/>
+	<rect id='item49' x='462' y='539' width='352' height='44' fill='' opacity='1'/>
+	<rect id='item50' x='462' y='586' width='352' height='44' fill='' opacity='1'/>
+	<rect id='item51' x='840' y='163' width='352' height='44' fill='' opacity='1'/>
+	<rect id='item52' x='840' y='210' width='352' height='44' fill='' opacity='1'/>
+	<rect id='item53' x='840' y='257' width='352' height='44' fill='' opacity='1'/>
+	<rect id='item54' x='840' y='304' width='352' height='44' fill='' opacity='1'/>
+	<rect id='item55' x='840' y='351' width='352' height='44' fill='' opacity='1'/>
+	<rect id='item56' x='840' y='398' width='352' height='44' fill='' opacity='1'/>
+	<rect id='item57' x='840' y='445' width='352' height='44' fill='' opacity='1'/>
+	</defs>
+	<g id='page_base'>
+	<image id='cursor' x='84' y='184' width='368' height='20' xlink:href='./cursor.png' opacity='1'/>
+	<image id='title_01_n' x='84' y='160' width='92' height='44' xlink:href='./title_01.png' opacity='1'/>
+	<image id='title_01_o' x='84' y='160' width='92' height='44' xlink:href='./title_01.png' opacity='0.5' filter='url(#Add)'/>
+	<image id='title_02_n' x='88' y='208' width='96' height='44' xlink:href='./title_02.png' opacity='1'/>
+	<image id='title_02_o' x='88' y='208' width='96' height='44' xlink:href='./title_02.png' opacity='0.5' filter='url(#Add)'/>
+	<image id='title_03_n' x='84' y='256' width='128' height='48' xlink:href='./title_03.png' opacity='1'/>
+	<image id='title_03_o' x='84' y='256' width='128' height='48' xlink:href='./title_03.png' opacity='0.5' filter='url(#Add)'/>
+	<image id='title_04_n' x='88' y='304' width='146' height='47' xlink:href='./title_04.png' opacity='1'/>
+	<image id='title_04_o' x='88' y='304' width='146' height='47' xlink:href='./title_04.png' opacity='0.5' filter='url(#Add)'/>
+	<image id='title_05_n' x='84' y='348' width='164' height='44' xlink:href='./title_05.png' opacity='1'/>
+	<image id='title_05_o' x='84' y='348' width='164' height='44' xlink:href='./title_05.png' opacity='0.5' filter='url(#Add)'/>
+	<image id='title_06_n' x='84' y='396' width='212' height='44' xlink:href='./title_06.png' opacity='1'/>
+	<image id='title_06_o' x='84' y='396' width='212' height='44' xlink:href='./title_06.png' opacity='0.5' filter='url(#Add)'/>
+	<image id='title_07_n' x='88' y='444' width='296' height='48' xlink:href='./title_07.png' opacity='1'/>
+	<image id='title_07_o' x='88' y='444' width='296' height='48' xlink:href='./title_07.png' opacity='0.5' filter='url(#Add)'/>
+	<image id='title_08_n' x='84' y='492' width='104' height='40' xlink:href='./title_08.png' opacity='1'/>
+	<image id='title_08_o' x='84' y='492' width='104' height='40' xlink:href='./title_08.png' opacity='0.5' filter='url(#Add)'/>
+	<image id='title_09_n' x='88' y='536' width='132' height='44' xlink:href='./title_09.png' opacity='1'/>
+	<image id='title_09_o' x='88' y='536' width='132' height='44' xlink:href='./title_09.png' opacity='0.5' filter='url(#Add)'/>
+	<image id='title_10_n' x='88' y='584' width='68' height='52' xlink:href='./title_10.png' opacity='1'/>
+	<image id='title_10_o' x='88' y='584' width='68' height='52' xlink:href='./title_10.png' opacity='0.5' filter='url(#Add)'/>
+	<image id='title_11_n' x='464' y='160' width='116' height='44' xlink:href='./title_11.png' opacity='1'/>
+	<image id='title_11_o' x='464' y='160' width='116' height='44' xlink:href='./title_11.png' opacity='0.5' filter='url(#Add)'/>
+	<image id='title_12_n' x='464' y='208' width='124' height='44' xlink:href='./title_12.png' opacity='1'/>
+	<image id='title_12_o' x='464' y='208' width='124' height='44' xlink:href='./title_12.png' opacity='0.5' filter='url(#Add)'/>
+	<image id='title_13_n' x='464' y='256' width='144' height='48' xlink:href='./title_13.png' opacity='1'/>
+	<image id='title_13_o' x='464' y='256' width='144' height='48' xlink:href='./title_13.png' opacity='0.5' filter='url(#Add)'/>
+	<image id='title_14_n' x='464' y='304' width='192' height='40' xlink:href='./title_14.png' opacity='1'/>
+	<image id='title_14_o' x='464' y='304' width='192' height='40' xlink:href='./title_14.png' opacity='0.5' filter='url(#Add)'/>
+	<image id='title_15_n' x='464' y='348' width='204' height='52' xlink:href='./title_15.png' opacity='1'/>
+	<image id='title_15_o' x='464' y='348' width='204' height='52' xlink:href='./title_15.png' opacity='0.5' filter='url(#Add)'/>
+	<image id='title_16_n' x='464' y='396' width='96' height='44' xlink:href='./title_16.png' opacity='1'/>
+	<image id='title_16_o' x='464' y='396' width='96' height='44' xlink:href='./title_16.png' opacity='0.5' filter='url(#Add)'/>
+	<image id='title_17_n' x='464' y='444' width='168' height='44' xlink:href='./title_17.png' opacity='1'/>
+	<image id='title_17_o' x='464' y='444' width='168' height='44' xlink:href='./title_17.png' opacity='0.5' filter='url(#Add)'/>
+	<image id='title_18_n' x='464' y='492' width='136' height='40' xlink:href='./title_18.png' opacity='1'/>
+	<image id='title_18_o' x='464' y='492' width='136' height='40' xlink:href='./title_18.png' opacity='0.5' filter='url(#Add)'/>
+	<image id='title_19_n' x='464' y='536' width='152' height='44' xlink:href='./title_19.png' opacity='1'/>
+	<image id='title_19_o' x='464' y='536' width='152' height='44' xlink:href='./title_19.png' opacity='0.5' filter='url(#Add)'/>
+	<image id='title_20_n' x='468' y='584' width='164' height='44' xlink:href='./title_20.png' opacity='1'/>
+	<image id='title_20_o' x='468' y='584' width='164' height='44' xlink:href='./title_20.png' opacity='0.5' filter='url(#Add)'/>
+	<image id='title_21_n' x='844' y='160' width='200' height='52' xlink:href='./title_21.png' opacity='1'/>
+	<image id='title_21_o' x='844' y='160' width='200' height='52' xlink:href='./title_21.png' opacity='0.5' filter='url(#Add)'/>
+	<image id='title_22_n' x='844' y='208' width='132' height='44' xlink:href='./title_22.png' opacity='1'/>
+	<image id='title_22_o' x='844' y='208' width='132' height='44' xlink:href='./title_22.png' opacity='0.5' filter='url(#Add)'/>
+	<image id='title_23_n' x='844' y='256' width='176' height='44' xlink:href='./title_23.png' opacity='1'/>
+	<image id='title_23_o' x='844' y='256' width='176' height='44' xlink:href='./title_23.png' opacity='0.5' filter='url(#Add)'/>
+	<image id='title_24_n' x='844' y='304' width='212' height='40' xlink:href='./title_24.png' opacity='1'/>
+	<image id='title_24_o' x='844' y='304' width='212' height='40' xlink:href='./title_24.png' opacity='0.5' filter='url(#Add)'/>
+	<image id='title_25_n' x='844' y='348' width='228' height='52' xlink:href='./title_25.png' opacity='1'/>
+	<image id='title_25_o' x='844' y='348' width='228' height='52' xlink:href='./title_25.png' opacity='0.5' filter='url(#Add)'/>
+	<image id='title_26_n' x='844' y='396' width='232' height='44' xlink:href='./title_26.png' opacity='1'/>
+	<image id='title_26_o' x='844' y='396' width='232' height='44' xlink:href='./title_26.png' opacity='0.5' filter='url(#Add)'/>
+	<image id='title_27_n' x='844' y='444' width='180' height='48' xlink:href='./title_27.png' opacity='1'/>
+	<image id='title_27_o' x='844' y='444' width='180' height='48' xlink:href='./title_27.png' opacity='0.5' filter='url(#Add)'/>
+	<image id='title_28_n' x='844' y='488' width='152' height='52' xlink:href='./title_28.png' opacity='1'/>
+	<image id='title_28_o' x='844' y='488' width='152' height='52' xlink:href='./title_28.png' opacity='0.5' filter='url(#Add)'/>
+	<image id='title_29_n' x='844' y='536' width='324' height='52' xlink:href='./title_29.png' opacity='1'/>
+	<image id='title_29_o' x='844' y='536' width='324' height='52' xlink:href='./title_29.png' opacity='0.5' filter='url(#Add)'/>
+	<image id='title_30_n' x='848' y='584' width='220' height='52' xlink:href='./title_30.png' opacity='1'/>
+	<image id='title_30_o' x='848' y='584' width='220' height='52' xlink:href='./title_30.png' opacity='0.5' filter='url(#Add)'/>
+	<g transform='translate(1280 0)'>
+	<image id='title_31_n' x='84' y='160' width='152' height='44' xlink:href='./title_31.png' opacity='1'/>
+	<image id='title_31_o' x='84' y='160' width='152' height='44' xlink:href='./title_31.png' opacity='0.5' filter='url(#Add)'/>
+	<image id='title_32_n' x='88' y='208' width='172' height='44' xlink:href='./title_32.png' opacity='1'/>
+	<image id='title_32_o' x='88' y='208' width='172' height='44' xlink:href='./title_32.png' opacity='0.5' filter='url(#Add)'/>
+	<image id='title_33_n' x='84' y='256' width='220' height='48' xlink:href='./title_33.png' opacity='1'/>
+	<image id='title_33_o' x='84' y='256' width='220' height='48' xlink:href='./title_33.png' opacity='0.5' filter='url(#Add)'/>
+	<image id='title_34_n' x='84' y='304' width='208' height='48' xlink:href='./title_34.png' opacity='1'/>
+	<image id='title_34_o' x='84' y='304' width='208' height='48' xlink:href='./title_34.png' opacity='0.5' filter='url(#Add)'/>
+	<image id='title_35_n' x='84' y='348' width='216' height='52' xlink:href='./title_35.png' opacity='1'/>
+	<image id='title_35_o' x='84' y='348' width='216' height='52' xlink:href='./title_35.png' opacity='0.5' filter='url(#Add)'/>
+	<image id='title_36_n' x='84' y='396' width='184' height='44' xlink:href='./title_36.png' opacity='1'/>
+	<image id='title_36_o' x='84' y='396' width='184' height='44' xlink:href='./title_36.png' opacity='0.5' filter='url(#Add)'/>
+	<image id='title_37_n' x='88' y='444' width='212' height='44' xlink:href='./title_37.png' opacity='1'/>
+	<image id='title_37_o' x='88' y='444' width='212' height='44' xlink:href='./title_37.png' opacity='0.5' filter='url(#Add)'/>
+	<image id='title_38_n' x='84' y='492' width='152' height='48' xlink:href='./title_38.png' opacity='1'/>
+	<image id='title_38_o' x='84' y='492' width='152' height='48' xlink:href='./title_38.png' opacity='0.5' filter='url(#Add)'/>
+	<image id='title_39_n' x='88' y='536' width='148' height='52' xlink:href='./title_39.png' opacity='1'/>
+	<image id='title_39_o' x='88' y='536' width='148' height='52' xlink:href='./title_39.png' opacity='0.5' filter='url(#Add)'/>
+	<image id='title_40_n' x='88' y='584' width='140' height='52' xlink:href='./title_40.png' opacity='1'/>
+	<image id='title_40_o' x='88' y='584' width='140' height='52' xlink:href='./title_40.png' opacity='0.5' filter='url(#Add)'/>
+	<image id='title_41_n' x='464' y='160' width='216' height='44' xlink:href='./title_41.png' opacity='1'/>
+	<image id='title_41_o' x='464' y='160' width='216' height='44' xlink:href='./title_41.png' opacity='0.5' filter='url(#Add)'/>
+	<image id='title_42_n' x='464' y='208' width='224' height='44' xlink:href='./title_42.png' opacity='1'/>
+	<image id='title_42_o' x='464' y='208' width='224' height='44' xlink:href='./title_42.png' opacity='0.5' filter='url(#Add)'/>
+	<image id='title_43_n' x='464' y='256' width='92' height='44' xlink:href='./title_43.png' opacity='1'/>
+	<image id='title_43_o' x='464' y='256' width='92' height='44' xlink:href='./title_43.png' opacity='0.5' filter='url(#Add)'/>
+	<image id='title_44_n' x='464' y='304' width='108' height='48' xlink:href='./title_44.png' opacity='1'/>
+	<image id='title_44_o' x='464' y='304' width='108' height='48' xlink:href='./title_44.png' opacity='0.5' filter='url(#Add)'/>
+	<image id='title_45_n' x='464' y='344' width='212' height='48' xlink:href='./title_45.png' opacity='1'/>
+	<image id='title_45_o' x='464' y='344' width='212' height='48' xlink:href='./title_45.png' opacity='0.5' filter='url(#Add)'/>
+	<image id='title_46_n' x='462' y='398' width='296' height='52' xlink:href='./title_46.png' opacity='1'/>
+	<image id='title_46_o' x='462' y='398' width='296' height='52' xlink:href='./title_46.png' opacity='0.5' filter='url(#Add)'/>
+	<image id='title_47_n' x='462' y='445' width='202' height='52' xlink:href='./title_47.png' opacity='1'/>
+	<image id='title_47_o' x='462' y='445' width='202' height='52' xlink:href='./title_47.png' opacity='0.5' filter='url(#Add)'/>
+	<image id='title_48_n' x='462' y='492' width='250' height='52' xlink:href='./title_48.png' opacity='1'/>
+	<image id='title_48_o' x='462' y='492' width='250' height='52' xlink:href='./title_48.png' opacity='0.5' filter='url(#Add)'/>
+	<image id='title_49_n' x='462' y='539' width='99' height='52' xlink:href='./title_49.png' opacity='1'/>
+	<image id='title_49_o' x='462' y='539' width='99' height='52' xlink:href='./title_49.png' opacity='0.5' filter='url(#Add)'/>
+	<image id='title_50_n' x='462' y='586' width='225' height='52' xlink:href='./title_50.png' opacity='1'/>
+	<image id='title_50_o' x='462' y='586' width='225' height='52' xlink:href='./title_50.png' opacity='0.5' filter='url(#Add)'/>
+	<image id='title_51_n' x='840' y='163' width='103' height='52' xlink:href='./title_51.png' opacity='1'/>
+	<image id='title_51_o' x='840' y='163' width='103' height='52' xlink:href='./title_51.png' opacity='0.5' filter='url(#Add)'/>
+	<image id='title_52_n' x='840' y='210' width='96' height='52' xlink:href='./title_52.png' opacity='1'/>
+	<image id='title_52_o' x='840' y='210' width='96' height='52' xlink:href='./title_52.png' opacity='0.5' filter='url(#Add)'/>
+	<image id='title_53_n' x='840' y='257' width='87' height='52' xlink:href='./title_53.png' opacity='1'/>
+	<image id='title_53_o' x='840' y='257' width='87' height='52' xlink:href='./title_53.png' opacity='0.5' filter='url(#Add)'/>
+	<image id='title_54_n' x='840' y='304' width='178' height='52' xlink:href='./title_54.png' opacity='1'/>
+	<image id='title_54_o' x='840' y='304' width='178' height='52' xlink:href='./title_54.png' opacity='0.5' filter='url(#Add)'/>
+	<image id='title_55_n' x='840' y='351' width='274' height='52' xlink:href='./title_55.png' opacity='1'/>
+	<image id='title_55_o' x='840' y='351' width='274' height='52' xlink:href='./title_55.png' opacity='0.5' filter='url(#Add)'/>
+	<image id='title_56_n' x='840' y='398' width='99' height='52' xlink:href='./title_56.png' opacity='1'/>
+	<image id='title_56_o' x='840' y='398' width='99' height='52' xlink:href='./title_56.png' opacity='0.5' filter='url(#Add)'/>
+	<image id='title_57_n' x='840' y='445' width='229' height='52' xlink:href='./title_57.png' opacity='1'/>
+	<image id='title_57_o' x='840' y='445' width='229' height='52' xlink:href='./title_57.png' opacity='0.5' filter='url(#Add)'/>
+	</g>
+	</g>
+	<image id='music_frame' x='0' y='96' width='1228' height='48' xlink:href='./music_frame.png' opacity='1'/>
+	<!-- [option] fadebgm:no:true -->
+	<g id='ostx_vn'>
+		<!-- イメージ -->
+		<defs>
+			<g id='ostx_vn_n'>
+			</g>
+			<g id='ostx_vn_o'>
+			</g>
+			<g id='ostx_vn_c'>
+			</g>
+			<g id='ostx_vn_ov'>
+				<use xlink:href='#ostx_vn_o'>
+					<animate attributeName='opacity' begin='0' dur='0.2' keyTimes='0;1' values='0;1' fill='freeze'/>
+				</use>
+			</g>
+			<g id='ostx_vn_fc'>
+				<use xlink:href='#ostx_vn_o'>
+					<animate attributeName='opacity' begin='0' dur='1' keyTimes='0;0.5;1' values='1;0;1' repeatDur='indefinite'/>
+				</use>
+			</g>
+		</defs>
+		<!-- no(Check) -->
+		<g id='ostx_vn_check_normal'>
+			<use xlink:href='#ostx_vn_c'/>
+		</g>
+		<g id='ostx_vn_check_over'>
+			<use xlink:href='#ostx_vn_c'/>
+			<use xlink:href='#ostx_vn_ov'/>
+		</g>
+		<g id='ostx_vn_check_focus'>
+			<use xlink:href='#ostx_vn_c'/>
+			<use xlink:href='#ostx_vn_fc'/>
+		</g>
+		<g id='ostx_vn_check_focusover'>
+			<use xlink:href='#ostx_vn_c'/>
+			<use xlink:href='#ostx_vn_ov'/>
+		</g>
+		<!-- no(Uncheck) -->
+		<g id='ostx_vn_uncheck_normal'>
+			<use xlink:href='#ostx_vn_n'/>
+		</g>
+		<g id='ostx_vn_uncheck_over'>
+			<use xlink:href='#ostx_vn_n'/>
+			<use xlink:href='#ostx_vn_ov'/>
+		</g>
+		<g id='ostx_vn_uncheck_focus'>
+			<use xlink:href='#ostx_vn_n'/>
+			<use xlink:href='#ostx_vn_fc'/>
+		</g>
+		<g id='ostx_vn_uncheck_focusover'>
+			<use xlink:href='#ostx_vn_n'/>
+			<use xlink:href='#ostx_vn_ov'/>
+		</g>
+		<!-- ボタン -->
+		<ui:button id='ostx_vn_opt' tabstop='true' x='642' y='93' width='156' height='54' on='#ostx_vn_check_normal' on_focus='#ostx_vn_check_focus' on_over='#ostx_vn_check_over' on_focusover='#ostx_vn_check_focusover' off='#ostx_vn_uncheck_normal' off_focus='#ostx_vn_uncheck_focus' off_over='#ostx_vn_uncheck_over' off_focusover='#ostx_vn_uncheck_focusover'/>
+	</g>
+	<!-- [option] fadebgm:no:true -->
+	<g id='ostx_an'>
+		<!-- イメージ -->
+		<defs>
+			<g id='ostx_an_n'>
+			</g>
+			<g id='ostx_an_o'>
+			</g>
+			<g id='ostx_an_c'>
+			</g>
+			<g id='ostx_an_ov'>
+				<use xlink:href='#ostx_an_o'>
+					<animate attributeName='opacity' begin='0' dur='0.2' keyTimes='0;1' values='0;1' fill='freeze'/>
+				</use>
+			</g>
+			<g id='ostx_an_fc'>
+				<use xlink:href='#ostx_an_o'>
+					<animate attributeName='opacity' begin='0' dur='1' keyTimes='0;0.5;1' values='1;0;1' repeatDur='indefinite'/>
+				</use>
+			</g>
+		</defs>
+		<!-- no(Check) -->
+		<g id='ostx_an_check_normal'>
+			<use xlink:href='#ostx_an_c'/>
+		</g>
+		<g id='ostx_an_check_over'>
+			<use xlink:href='#ostx_an_c'/>
+			<use xlink:href='#ostx_an_ov'/>
+		</g>
+		<g id='ostx_an_check_focus'>
+			<use xlink:href='#ostx_an_c'/>
+			<use xlink:href='#ostx_an_fc'/>
+		</g>
+		<g id='ostx_an_check_focusover'>
+			<use xlink:href='#ostx_an_c'/>
+			<use xlink:href='#ostx_an_ov'/>
+		</g>
+		<!-- no(Uncheck) -->
+		<g id='ostx_an_uncheck_normal'>
+			<use xlink:href='#ostx_an_n'/>
+		</g>
+		<g id='ostx_an_uncheck_over'>
+			<use xlink:href='#ostx_an_n'/>
+			<use xlink:href='#ostx_an_ov'/>
+		</g>
+		<g id='ostx_an_uncheck_focus'>
+			<use xlink:href='#ostx_an_n'/>
+			<use xlink:href='#ostx_an_fc'/>
+		</g>
+		<g id='ostx_an_uncheck_focusover'>
+			<use xlink:href='#ostx_an_n'/>
+			<use xlink:href='#ostx_an_ov'/>
+		</g>
+		<!-- ボタン -->
+		<ui:button id='ostx_an_opt' tabstop='true' x='814' y='93' width='156' height='54' on='#ostx_an_check_normal' on_focus='#ostx_an_check_focus' on_over='#ostx_an_check_over' on_focusover='#ostx_an_check_focusover' off='#ostx_an_uncheck_normal' off_focus='#ostx_an_uncheck_focus' off_over='#ostx_an_uncheck_over' off_focusover='#ostx_an_uncheck_focusover'/>
+	</g>
+	<!-- [button] prev: -->
+	<g id="prev">
+		<!-- イメージ -->
+		<defs>
+			<g id="prev_f">
+				<use xlink:href="#prev_o">
+					<animate attributeName="opacity" begin="0" dur="1" keyTimes="0;0.5;1" values="1;0;1" repeatDur="indefinite"/>
+				</use>
+			</g>
+		</defs>
+		<g id="prev_normal">
+			<use xlink:href="#prev_n"/>
+		</g>
+		<g id="prev_over">
+			<use xlink:href="#prev_n"/>
+			<use xlink:href="#prev_o">
+				<animate attributeName="opacity" begin="0" dur="0.2" keyTimes="0;1" values="0;1" fill="freeze"/>
+			</use>
+		</g>
+		<g id="prev_focus">
+			<use xlink:href="#prev_n"/>
+			<use xlink:href="#prev_f"/>
+		</g>
+		<g id="prev_focusover">
+			<use xlink:href="#prev_n"/>
+			<use xlink:href="#prev_o"/>
+		</g>
+		<!-- ボタン -->
+		<ui:button tabstop="" id="prev_btn" x="52" y="650" width="182" height="50" off="#prev_normal" off_focus="#prev_focus" off_over="#prev_over" off_focusover="#prev_focusover"/>
+	</g>
+	<!-- [button] stop: -->
+	<g id="stop">
+		<!-- イメージ -->
+		<defs>
+			<g id="stop_f">
+				<use xlink:href="#stop_o">
+					<animate attributeName="opacity" begin="0" dur="1" keyTimes="0;0.5;1" values="1;0;1" repeatDur="indefinite"/>
+				</use>
+			</g>
+		</defs>
+		<g id="stop_normal">
+			<use xlink:href="#stop_n"/>
+		</g>
+		<g id="stop_over">
+			<use xlink:href="#stop_n"/>
+			<use xlink:href="#stop_o">
+				<animate attributeName="opacity" begin="0" dur="0.2" keyTimes="0;1" values="0;1" fill="freeze"/>
+			</use>
+		</g>
+		<g id="stop_focus">
+			<use xlink:href="#stop_n"/>
+			<use xlink:href="#stop_f"/>
+		</g>
+		<g id="stop_focusover">
+			<use xlink:href="#stop_n"/>
+			<use xlink:href="#stop_o"/>
+		</g>
+		<!-- ボタン -->
+		<ui:button tabstop="" id="stop_btn" x="248" y="650" width="182" height="50" off="#stop_normal" off_focus="#stop_focus" off_over="#stop_over" off_focusover="#stop_focusover"/>
+	</g>
+	<!-- [check] play: -->
+	<g id='play_'>
+		<!-- イメージ -->
+		<defs>
+			<g id='play_ov'>
+				<use xlink:href='#play_o'>
+					<animate attributeName='opacity' begin='0' dur='0.2' keyTimes='0;1' values='0;1' fill='freeze'/>
+				</use>
+			</g>
+			<g id='play_fc'>
+				<use xlink:href='#play_o'>
+					<animate attributeName='opacity' begin='0' dur='1' keyTimes='0;0.5;1' values='1;0;1' repeatDur='indefinite'/>
+				</use>
+			</g>
+		</defs>
+		<!-- (Check) -->
+		<g id='play_check_normal'>
+			<use xlink:href='#play_c'/>
+		</g>
+		<g id='play_check_over'>
+			<use xlink:href='#play_c'/>
+			<use xlink:href='#play_ov'/>
+		</g>
+		<g id='play_check_focus'>
+			<use xlink:href='#play_c'/>
+			<use xlink:href='#play_fc'/>
+		</g>
+		<g id='play_check_focusover'>
+			<use xlink:href='#play_c'/>
+			<use xlink:href='#play_ov'/>
+		</g>
+		<!-- (Uncheck) -->
+		<g id='play_uncheck_normal'>
+			<use xlink:href='#play_n'/>
+		</g>
+		<g id='play_uncheck_over'>
+			<use xlink:href='#play_n'/>
+			<use xlink:href='#play_ov'/>
+		</g>
+		<g id='play_uncheck_focus'>
+			<use xlink:href='#play_n'/>
+			<use xlink:href='#play_fc'/>
+		</g>
+		<g id='play_uncheck_focusover'>
+			<use xlink:href='#play_n'/>
+			<use xlink:href='#play_ov'/>
+		</g>
+		<!-- ボタン -->
+		<ui:button id='play_chk' tabstop='' x='444' y='650' width='182' height='50' on='#play_check_normal' on_focus='#play_check_focus' on_over='#play_check_over' on_focusover='#play_check_focusover' off='#play_uncheck_normal' off_focus='#play_uncheck_focus' off_over='#play_uncheck_over' off_focusover='#play_uncheck_focusover'/>
+	</g>
+	<!-- [button] next: -->
+	<g id="next">
+		<!-- イメージ -->
+		<defs>
+			<g id="next_f">
+				<use xlink:href="#next_o">
+					<animate attributeName="opacity" begin="0" dur="1" keyTimes="0;0.5;1" values="1;0;1" repeatDur="indefinite"/>
+				</use>
+			</g>
+		</defs>
+		<g id="next_normal">
+			<use xlink:href="#next_n"/>
+		</g>
+		<g id="next_over">
+			<use xlink:href="#next_n"/>
+			<use xlink:href="#next_o">
+				<animate attributeName="opacity" begin="0" dur="0.2" keyTimes="0;1" values="0;1" fill="freeze"/>
+			</use>
+		</g>
+		<g id="next_focus">
+			<use xlink:href="#next_n"/>
+			<use xlink:href="#next_f"/>
+		</g>
+		<g id="next_focusover">
+			<use xlink:href="#next_n"/>
+			<use xlink:href="#next_o"/>
+		</g>
+		<!-- ボタン -->
+		<ui:button tabstop="" id="next_btn" x="640" y="650" width="182" height="50" off="#next_normal" off_focus="#next_focus" off_over="#next_over" off_focusover="#next_focusover"/>
+	</g>
+	<defs>
+	<image id='pagenext_n' x='1212' y='380' width='44' height='64' xlink:href='./pagenext_n.png' opacity='1'/>
+	<image id='pageprev_n' x='24' y='380' width='44' height='64' xlink:href='./pageprev_n.png' opacity='1'/>
+	<image id='pagenext_o' x='1212' y='380' width='44' height='60' xlink:href='./pagenext_o.png' opacity='1' filter='url(#Add)'/>
+	<image id='pageprev_o' x='24' y='380' width='44' height='60' xlink:href='./pageprev_o.png' opacity='1' filter='url(#Add)'/>
+	</defs>
+	<!-- [button] pagenext: -->
+	<g id="pagenext">
+		<!-- イメージ -->
+		<defs>
+			<g id="pagenext_f">
+				<use xlink:href="#pagenext_o">
+					<animate attributeName="opacity" begin="0" dur="1" keyTimes="0;0.5;1" values="1;0;1" repeatDur="indefinite"/>
+				</use>
+			</g>
+		</defs>
+		<g id="pagenext_normal">
+			<use xlink:href="#pagenext_n"/>
+		</g>
+		<g id="pagenext_over">
+			<use xlink:href="#pagenext_n"/>
+			<use xlink:href="#pagenext_o">
+				<animate attributeName="opacity" begin="0" dur="0.2" keyTimes="0;1" values="0;1" fill="freeze"/>
+			</use>
+		</g>
+		<g id="pagenext_focus">
+			<use xlink:href="#pagenext_n"/>
+			<use xlink:href="#pagenext_f"/>
+		</g>
+		<g id="pagenext_focusover">
+			<use xlink:href="#pagenext_n"/>
+			<use xlink:href="#pagenext_o"/>
+		</g>
+		<!-- ボタン -->
+		<ui:button tabstop="" id="pagenext_btn" x="1214" y="380" width="42" height="62" off="#pagenext_normal" off_focus="#pagenext_focus" off_over="#pagenext_over" off_focusover="#pagenext_focusover"/>
+	</g>
+	<!-- [button] pageprev: -->
+	<g id="pageprev">
+		<!-- イメージ -->
+		<defs>
+			<g id="pageprev_f">
+				<use xlink:href="#pageprev_o">
+					<animate attributeName="opacity" begin="0" dur="1" keyTimes="0;0.5;1" values="1;0;1" repeatDur="indefinite"/>
+				</use>
+			</g>
+		</defs>
+		<g id="pageprev_normal">
+			<use xlink:href="#pageprev_n"/>
+		</g>
+		<g id="pageprev_over">
+			<use xlink:href="#pageprev_n"/>
+			<use xlink:href="#pageprev_o">
+				<animate attributeName="opacity" begin="0" dur="0.2" keyTimes="0;1" values="0;1" fill="freeze"/>
+			</use>
+		</g>
+		<g id="pageprev_focus">
+			<use xlink:href="#pageprev_n"/>
+			<use xlink:href="#pageprev_f"/>
+		</g>
+		<g id="pageprev_focusover">
+			<use xlink:href="#pageprev_n"/>
+			<use xlink:href="#pageprev_o"/>
+		</g>
+		<!-- ボタン -->
+		<ui:button tabstop="" id="pageprev_btn" x="25" y="380" width="42" height="62" off="#pageprev_normal" off_focus="#pageprev_focus" off_over="#pageprev_over" off_focusover="#pageprev_focusover"/>
+	</g>
+	</g>
+</svg>

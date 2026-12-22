@@ -1,0 +1,13 @@
+__pycache__/
+source/dinput8.dll
+source/ost_switch.o
+ost_switch.dat.new
+
+# Music and ffmpeg don't belong in this repository
+*.ogg
+*.flac
+*.mp3
+*.wav
+*.m4a
+ffmpeg*
+ffprobe*

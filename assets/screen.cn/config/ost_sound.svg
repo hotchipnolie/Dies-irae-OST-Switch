@@ -1,0 +1,470 @@
+<svg width="640px" height="360px" xmlns='http://www.w3.org/2000/svg' xmlns:m='' xmlns:ui=''>
+	<defs>
+		<filter id='Multiply'>
+			<feBlend mode='multiply' in2='BackgroundImage' in='SourceGraphic'/>
+		</filter>
+		<filter id='Add'>
+			<feBlend mode='screen' in2='BackgroundImage' in='SourceGraphic'/>
+		</filter>
+	</defs>
+	<g transform='scale(0.8)'>
+	<image id='sound_base' x='0' y='96' width='1228' height='532' xlink:href='./sound_base.png' opacity='1'/>
+	<image id='ost_cap' x='633' y='512' width='240' height='56' xlink:href='./ost_cap.png' opacity='1'/>
+	<defs>
+	<image id='systemvoice_yes_n' x='696' y='600' width='240' height='60' xlink:href='./ost_vn_n.png' opacity='1'/>
+	<image id='systemvoice_yes_c' x='696' y='600' width='240' height='60' xlink:href='./ost_vn_c.png' opacity='1'/>
+	<image id='systemvoice_yes_o' x='696' y='600' width='240' height='60' xlink:href='./ost_vn_c.png' opacity='0.5' filter='url(#Add)'/>
+	<image id='systemvoice_no_n' x='944' y='600' width='240' height='60' xlink:href='./ost_an_n.png' opacity='1'/>
+	<image id='systemvoice_no_c' x='944' y='600' width='240' height='60' xlink:href='./ost_an_c.png' opacity='1'/>
+	<image id='systemvoice_no_o' x='944' y='600' width='240' height='60' xlink:href='./ost_an_c.png' opacity='0.5' filter='url(#Add)'/>
+	<image id='playvoice_n' x='528' y='516' width='68' height='44' xlink:href='./playvoice_n.png' opacity='1'/>
+	<image id='playenv_n' x='528' y='636' width='68' height='44' xlink:href='./playvoice_n.png' opacity='1'/>
+	<image id='playse_n' x='1120' y='276' width='68' height='44' xlink:href='./playse_n.png' opacity='1'/>
+	<image id='playsystemse_n' x='1120' y='396' width='68' height='44' xlink:href='./playse_n.png' opacity='1'/>
+	<image id='playmovie_n' x='1120' y='516' width='68' height='44' xlink:href='./playse_n.png' opacity='1'/>
+	<image id='off' x='944' y='620' width='244' height='60' xlink:href='./off.png' opacity='1'/>
+	<image id='on' x='696' y='620' width='240' height='60' xlink:href='./on.png' opacity='1'/>
+	<image id='playvoice_c' x='528' y='516' width='68' height='44' xlink:href='./playvoice_c.png' opacity='1'/>
+	<image id='playenv_c' x='528' y='636' width='68' height='44' xlink:href='./playvoice_c.png' opacity='1'/>
+	<image id='playse_c' x='1120' y='276' width='68' height='44' xlink:href='./playse_c.png' opacity='1'/>
+	<image id='playsystemse_c' x='1120' y='396' width='68' height='44' xlink:href='./playse_c.png' opacity='1'/>
+	<image id='playmovie_c' x='1120' y='516' width='68' height='44' xlink:href='./playse_c.png' opacity='1'/>
+	<image id='off' x='944' y='620' width='244' height='60' xlink:href='./off.png' opacity='1'/>
+	<image id='on' x='696' y='620' width='240' height='60' xlink:href='./on.png' opacity='1'/>
+	<image id='playvoice_o' x='528' y='516' width='68' height='40' xlink:href='./playvoice_o.png' opacity='1' filter='url(#Add)'/>
+	<image id='playenv_o' x='528' y='636' width='68' height='40' xlink:href='./playvoice_o.png' opacity='1' filter='url(#Add)'/>
+	<image id='playse_o' x='1124' y='276' width='64' height='40' xlink:href='./playse_o.png' opacity='1' filter='url(#Add)'/>
+	<image id='playsystemse_o' x='1124' y='396' width='64' height='40' xlink:href='./playse_o.png' opacity='1' filter='url(#Add)'/>
+	<image id='playmovie_o' x='1124' y='516' width='64' height='40' xlink:href='./playse_o.png' opacity='1' filter='url(#Add)'/>
+	<defs>
+		<g id="knob_normal">
+			<image id='knob' x='-30' y='-32' width='60' height='64' xlink:href='./knob.png'/>
+		</g>
+		<g id="knob_focus">
+			<image x='-30' y='-32' width='60' height='64' xlink:href='./knob.png'/>
+			<image x='-30' y='-32' width='60' height='64' xlink:href="./knob.png" filter="#Add">
+				<animate attributeName="opacity" begin="0" dur="1" keyTimes="0;0.5;1" values="1;0;1" repeatDur="indefinite"/>
+			</image>
+		</g>
+		<g id="knob_over">
+			<image x='-30' y='-32' width='60' height='64' xlink:href='./knob.png'/>
+			<image x='-30' y='-32' width='60' height='64' xlink:href="./knob.png" filter="#Add">
+				<animate attributeName="opacity" begin="0" dur="0.2" keyTimes="0;1" values="0;1" fill="freeze"/>
+			</image>
+		</g>
+	</defs>
+	</defs>
+	<!-- soundvolume:master:knob -->
+	<g id='master'>
+		<use id='master_knob_normal' xlink:href='#knob'/>
+		<use id='master_knob_focus' xlink:href='#knob_focus'/>
+		<use id='master_knob_over' xlink:href='#knob_over'/>
+		<ui:scrollbar id="master_vol" tabstop='true' x="100" y="229" width="493" height="36" min="0" max="100" page="10" bar="36" slider-normal="#master_knob_normal" slider-focus="#master_knob_focus" slider-over="#master_knob_over"/>
+	</g>
+	<!-- soundvolume:bgm:knob -->
+	<g id='bgm'>
+		<use id='bgm_knob_normal' xlink:href='#knob'/>
+		<use id='bgm_knob_focus' xlink:href='#knob_focus'/>
+		<use id='bgm_knob_over' xlink:href='#knob_over'/>
+		<ui:scrollbar id="bgm_vol" tabstop='true' x="100" y="349" width="493" height="36" min="0" max="100" page="10" bar="36" slider-normal="#bgm_knob_normal" slider-focus="#bgm_knob_focus" slider-over="#bgm_knob_over"/>
+	</g>
+	<!-- soundvolume:voice:knob -->
+	<g id='voice'>
+		<use id='voice_knob_normal' xlink:href='#knob'/>
+		<use id='voice_knob_focus' xlink:href='#knob_focus'/>
+		<use id='voice_knob_over' xlink:href='#knob_over'/>
+		<ui:scrollbar id="voice_vol" tabstop='true' x="100" y="469" width="493" height="36" min="0" max="100" page="10" bar="36" slider-normal="#voice_knob_normal" slider-focus="#voice_knob_focus" slider-over="#voice_knob_over"/>
+	</g>
+	<!-- [check] playvoice:true -->
+	<g id='playvoice_'>
+		<!-- イメージ -->
+		<defs>
+			<g id='playvoice_ov'>
+				<use xlink:href='#playvoice_o'>
+					<animate attributeName='opacity' begin='0' dur='0.2' keyTimes='0;1' values='0;1' fill='freeze'/>
+				</use>
+			</g>
+			<g id='playvoice_fc'>
+				<use xlink:href='#playvoice_o'>
+					<animate attributeName='opacity' begin='0' dur='1' keyTimes='0;0.5;1' values='1;0;1' repeatDur='indefinite'/>
+				</use>
+			</g>
+		</defs>
+		<!-- (Check) -->
+		<g id='playvoice_check_normal'>
+			<use xlink:href='#playvoice_c'/>
+		</g>
+		<g id='playvoice_check_over'>
+			<use xlink:href='#playvoice_c'/>
+			<use xlink:href='#playvoice_ov'/>
+		</g>
+		<g id='playvoice_check_focus'>
+			<use xlink:href='#playvoice_c'/>
+			<use xlink:href='#playvoice_fc'/>
+		</g>
+		<g id='playvoice_check_focusover'>
+			<use xlink:href='#playvoice_c'/>
+			<use xlink:href='#playvoice_ov'/>
+		</g>
+		<!-- (Uncheck) -->
+		<g id='playvoice_uncheck_normal'>
+			<use xlink:href='#playvoice_n'/>
+		</g>
+		<g id='playvoice_uncheck_over'>
+			<use xlink:href='#playvoice_n'/>
+			<use xlink:href='#playvoice_ov'/>
+		</g>
+		<g id='playvoice_uncheck_focus'>
+			<use xlink:href='#playvoice_n'/>
+			<use xlink:href='#playvoice_fc'/>
+		</g>
+		<g id='playvoice_uncheck_focusover'>
+			<use xlink:href='#playvoice_n'/>
+			<use xlink:href='#playvoice_ov'/>
+		</g>
+		<!-- ボタン -->
+		<ui:button id='playvoice_chk' tabstop='true' x='530' y='518' width='65' height='41' on='#playvoice_check_normal' on_focus='#playvoice_check_focus' on_over='#playvoice_check_over' on_focusover='#playvoice_check_focusover' off='#playvoice_uncheck_normal' off_focus='#playvoice_uncheck_focus' off_over='#playvoice_uncheck_over' off_focusover='#playvoice_uncheck_focusover'/>
+	</g>
+	<!-- soundvolume:env:knob -->
+	<g id='env'>
+		<use id='env_knob_normal' xlink:href='#knob'/>
+		<use id='env_knob_focus' xlink:href='#knob_focus'/>
+		<use id='env_knob_over' xlink:href='#knob_over'/>
+		<ui:scrollbar id="env_vol" tabstop='true' x="100" y="589" width="493" height="36" min="0" max="100" page="10" bar="36" slider-normal="#env_knob_normal" slider-focus="#env_knob_focus" slider-over="#env_knob_over"/>
+	</g>
+	<!-- [check] playenv:true -->
+	<g id='playenv_'>
+		<!-- イメージ -->
+		<defs>
+			<g id='playenv_ov'>
+				<use xlink:href='#playenv_o'>
+					<animate attributeName='opacity' begin='0' dur='0.2' keyTimes='0;1' values='0;1' fill='freeze'/>
+				</use>
+			</g>
+			<g id='playenv_fc'>
+				<use xlink:href='#playenv_o'>
+					<animate attributeName='opacity' begin='0' dur='1' keyTimes='0;0.5;1' values='1;0;1' repeatDur='indefinite'/>
+				</use>
+			</g>
+		</defs>
+		<!-- (Check) -->
+		<g id='playenv_check_normal'>
+			<use xlink:href='#playenv_c'/>
+		</g>
+		<g id='playenv_check_over'>
+			<use xlink:href='#playenv_c'/>
+			<use xlink:href='#playenv_ov'/>
+		</g>
+		<g id='playenv_check_focus'>
+			<use xlink:href='#playenv_c'/>
+			<use xlink:href='#playenv_fc'/>
+		</g>
+		<g id='playenv_check_focusover'>
+			<use xlink:href='#playenv_c'/>
+			<use xlink:href='#playenv_ov'/>
+		</g>
+		<!-- (Uncheck) -->
+		<g id='playenv_uncheck_normal'>
+			<use xlink:href='#playenv_n'/>
+		</g>
+		<g id='playenv_uncheck_over'>
+			<use xlink:href='#playenv_n'/>
+			<use xlink:href='#playenv_ov'/>
+		</g>
+		<g id='playenv_uncheck_focus'>
+			<use xlink:href='#playenv_n'/>
+			<use xlink:href='#playenv_fc'/>
+		</g>
+		<g id='playenv_uncheck_focusover'>
+			<use xlink:href='#playenv_n'/>
+			<use xlink:href='#playenv_ov'/>
+		</g>
+		<!-- ボタン -->
+		<ui:button id='playenv_chk' tabstop='true' x='530' y='638' width='65' height='41' on='#playenv_check_normal' on_focus='#playenv_check_focus' on_over='#playenv_check_over' on_focusover='#playenv_check_focusover' off='#playenv_uncheck_normal' off_focus='#playenv_uncheck_focus' off_over='#playenv_uncheck_over' off_focusover='#playenv_uncheck_focusover'/>
+	</g>
+	<!-- soundvolume:se:knob -->
+	<g id='se'>
+		<use id='se_knob_normal' xlink:href='#knob'/>
+		<use id='se_knob_focus' xlink:href='#knob_focus'/>
+		<use id='se_knob_over' xlink:href='#knob_over'/>
+		<ui:scrollbar id="se_vol" tabstop='true' x="693" y="229" width="493" height="36" min="0" max="100" page="10" bar="36" slider-normal="#se_knob_normal" slider-focus="#se_knob_focus" slider-over="#se_knob_over"/>
+	</g>
+	<!-- [check] playse:true -->
+	<g id='playse_'>
+		<!-- イメージ -->
+		<defs>
+			<g id='playse_ov'>
+				<use xlink:href='#playse_o'>
+					<animate attributeName='opacity' begin='0' dur='0.2' keyTimes='0;1' values='0;1' fill='freeze'/>
+				</use>
+			</g>
+			<g id='playse_fc'>
+				<use xlink:href='#playse_o'>
+					<animate attributeName='opacity' begin='0' dur='1' keyTimes='0;0.5;1' values='1;0;1' repeatDur='indefinite'/>
+				</use>
+			</g>
+		</defs>
+		<!-- (Check) -->
+		<g id='playse_check_normal'>
+			<use xlink:href='#playse_c'/>
+		</g>
+		<g id='playse_check_over'>
+			<use xlink:href='#playse_c'/>
+			<use xlink:href='#playse_ov'/>
+		</g>
+		<g id='playse_check_focus'>
+			<use xlink:href='#playse_c'/>
+			<use xlink:href='#playse_fc'/>
+		</g>
+		<g id='playse_check_focusover'>
+			<use xlink:href='#playse_c'/>
+			<use xlink:href='#playse_ov'/>
+		</g>
+		<!-- (Uncheck) -->
+		<g id='playse_uncheck_normal'>
+			<use xlink:href='#playse_n'/>
+		</g>
+		<g id='playse_uncheck_over'>
+			<use xlink:href='#playse_n'/>
+			<use xlink:href='#playse_ov'/>
+		</g>
+		<g id='playse_uncheck_focus'>
+			<use xlink:href='#playse_n'/>
+			<use xlink:href='#playse_fc'/>
+		</g>
+		<g id='playse_uncheck_focusover'>
+			<use xlink:href='#playse_n'/>
+			<use xlink:href='#playse_ov'/>
+		</g>
+		<!-- ボタン -->
+		<ui:button id='playse_chk' tabstop='true' x='1123' y='278' width='65' height='41' on='#playse_check_normal' on_focus='#playse_check_focus' on_over='#playse_check_over' on_focusover='#playse_check_focusover' off='#playse_uncheck_normal' off_focus='#playse_uncheck_focus' off_over='#playse_uncheck_over' off_focusover='#playse_uncheck_focusover'/>
+	</g>
+	<!-- soundvolume:systemse:knob -->
+	<g id='systemse'>
+		<use id='systemse_knob_normal' xlink:href='#knob'/>
+		<use id='systemse_knob_focus' xlink:href='#knob_focus'/>
+		<use id='systemse_knob_over' xlink:href='#knob_over'/>
+		<ui:scrollbar id="systemse_vol" tabstop='true' x="693" y="349" width="493" height="36" min="0" max="100" page="10" bar="36" slider-normal="#systemse_knob_normal" slider-focus="#systemse_knob_focus" slider-over="#systemse_knob_over"/>
+	</g>
+	<!-- [check] playsystemse:true -->
+	<g id='playsystemse_'>
+		<!-- イメージ -->
+		<defs>
+			<g id='playsystemse_ov'>
+				<use xlink:href='#playsystemse_o'>
+					<animate attributeName='opacity' begin='0' dur='0.2' keyTimes='0;1' values='0;1' fill='freeze'/>
+				</use>
+			</g>
+			<g id='playsystemse_fc'>
+				<use xlink:href='#playsystemse_o'>
+					<animate attributeName='opacity' begin='0' dur='1' keyTimes='0;0.5;1' values='1;0;1' repeatDur='indefinite'/>
+				</use>
+			</g>
+		</defs>
+		<!-- (Check) -->
+		<g id='playsystemse_check_normal'>
+			<use xlink:href='#playsystemse_c'/>
+		</g>
+		<g id='playsystemse_check_over'>
+			<use xlink:href='#playsystemse_c'/>
+			<use xlink:href='#playsystemse_ov'/>
+		</g>
+		<g id='playsystemse_check_focus'>
+			<use xlink:href='#playsystemse_c'/>
+			<use xlink:href='#playsystemse_fc'/>
+		</g>
+		<g id='playsystemse_check_focusover'>
+			<use xlink:href='#playsystemse_c'/>
+			<use xlink:href='#playsystemse_ov'/>
+		</g>
+		<!-- (Uncheck) -->
+		<g id='playsystemse_uncheck_normal'>
+			<use xlink:href='#playsystemse_n'/>
+		</g>
+		<g id='playsystemse_uncheck_over'>
+			<use xlink:href='#playsystemse_n'/>
+			<use xlink:href='#playsystemse_ov'/>
+		</g>
+		<g id='playsystemse_uncheck_focus'>
+			<use xlink:href='#playsystemse_n'/>
+			<use xlink:href='#playsystemse_fc'/>
+		</g>
+		<g id='playsystemse_uncheck_focusover'>
+			<use xlink:href='#playsystemse_n'/>
+			<use xlink:href='#playsystemse_ov'/>
+		</g>
+		<!-- ボタン -->
+		<ui:button id='playsystemse_chk' tabstop='true' x='1123' y='398' width='65' height='41' on='#playsystemse_check_normal' on_focus='#playsystemse_check_focus' on_over='#playsystemse_check_over' on_focusover='#playsystemse_check_focusover' off='#playsystemse_uncheck_normal' off_focus='#playsystemse_uncheck_focus' off_over='#playsystemse_uncheck_over' off_focusover='#playsystemse_uncheck_focusover'/>
+	</g>
+	<!-- soundvolume:movie:knob -->
+	<g id='movie'>
+		<use id='movie_knob_normal' xlink:href='#knob'/>
+		<use id='movie_knob_focus' xlink:href='#knob_focus'/>
+		<use id='movie_knob_over' xlink:href='#knob_over'/>
+		<ui:scrollbar id="movie_vol" tabstop='true' x="693" y="469" width="493" height="36" min="0" max="100" page="10" bar="36" slider-normal="#movie_knob_normal" slider-focus="#movie_knob_focus" slider-over="#movie_knob_over"/>
+	</g>
+	<!-- [check] playmovie:true -->
+	<g id='playmovie_'>
+		<!-- イメージ -->
+		<defs>
+			<g id='playmovie_ov'>
+				<use xlink:href='#playmovie_o'>
+					<animate attributeName='opacity' begin='0' dur='0.2' keyTimes='0;1' values='0;1' fill='freeze'/>
+				</use>
+			</g>
+			<g id='playmovie_fc'>
+				<use xlink:href='#playmovie_o'>
+					<animate attributeName='opacity' begin='0' dur='1' keyTimes='0;0.5;1' values='1;0;1' repeatDur='indefinite'/>
+				</use>
+			</g>
+		</defs>
+		<!-- (Check) -->
+		<g id='playmovie_check_normal'>
+			<use xlink:href='#playmovie_c'/>
+		</g>
+		<g id='playmovie_check_over'>
+			<use xlink:href='#playmovie_c'/>
+			<use xlink:href='#playmovie_ov'/>
+		</g>
+		<g id='playmovie_check_focus'>
+			<use xlink:href='#playmovie_c'/>
+			<use xlink:href='#playmovie_fc'/>
+		</g>
+		<g id='playmovie_check_focusover'>
+			<use xlink:href='#playmovie_c'/>
+			<use xlink:href='#playmovie_ov'/>
+		</g>
+		<!-- (Uncheck) -->
+		<g id='playmovie_uncheck_normal'>
+			<use xlink:href='#playmovie_n'/>
+		</g>
+		<g id='playmovie_uncheck_over'>
+			<use xlink:href='#playmovie_n'/>
+			<use xlink:href='#playmovie_ov'/>
+		</g>
+		<g id='playmovie_uncheck_focus'>
+			<use xlink:href='#playmovie_n'/>
+			<use xlink:href='#playmovie_fc'/>
+		</g>
+		<g id='playmovie_uncheck_focusover'>
+			<use xlink:href='#playmovie_n'/>
+			<use xlink:href='#playmovie_ov'/>
+		</g>
+		<!-- ボタン -->
+		<ui:button id='playmovie_chk' tabstop='true' x='1123' y='518' width='65' height='41' on='#playmovie_check_normal' on_focus='#playmovie_check_focus' on_over='#playmovie_check_over' on_focusover='#playmovie_check_focusover' off='#playmovie_uncheck_normal' off_focus='#playmovie_uncheck_focus' off_over='#playmovie_uncheck_over' off_focusover='#playmovie_uncheck_focusover'/>
+	</g>
+	<!-- [option] fadebgm:no:true -->
+	<g id='systemvoice_yes'>
+		<!-- イメージ -->
+		<defs>
+			<g id='systemvoice_yes_n'>
+			</g>
+			<g id='systemvoice_yes_o'>
+			</g>
+			<g id='systemvoice_yes_c'>
+			</g>
+			<g id='systemvoice_yes_ov'>
+				<use xlink:href='#systemvoice_yes_o'>
+					<animate attributeName='opacity' begin='0' dur='0.2' keyTimes='0;1' values='0;1' fill='freeze'/>
+				</use>
+			</g>
+			<g id='systemvoice_yes_fc'>
+				<use xlink:href='#systemvoice_yes_o'>
+					<animate attributeName='opacity' begin='0' dur='1' keyTimes='0;0.5;1' values='1;0;1' repeatDur='indefinite'/>
+				</use>
+			</g>
+		</defs>
+		<!-- no(Check) -->
+		<g id='systemvoice_yes_check_normal'>
+			<use xlink:href='#systemvoice_yes_c'/>
+		</g>
+		<g id='systemvoice_yes_check_over'>
+			<use xlink:href='#systemvoice_yes_c'/>
+			<use xlink:href='#systemvoice_yes_ov'/>
+		</g>
+		<g id='systemvoice_yes_check_focus'>
+			<use xlink:href='#systemvoice_yes_c'/>
+			<use xlink:href='#systemvoice_yes_fc'/>
+		</g>
+		<g id='systemvoice_yes_check_focusover'>
+			<use xlink:href='#systemvoice_yes_c'/>
+			<use xlink:href='#systemvoice_yes_ov'/>
+		</g>
+		<!-- no(Uncheck) -->
+		<g id='systemvoice_yes_uncheck_normal'>
+			<use xlink:href='#systemvoice_yes_n'/>
+		</g>
+		<g id='systemvoice_yes_uncheck_over'>
+			<use xlink:href='#systemvoice_yes_n'/>
+			<use xlink:href='#systemvoice_yes_ov'/>
+		</g>
+		<g id='systemvoice_yes_uncheck_focus'>
+			<use xlink:href='#systemvoice_yes_n'/>
+			<use xlink:href='#systemvoice_yes_fc'/>
+		</g>
+		<g id='systemvoice_yes_uncheck_focusover'>
+			<use xlink:href='#systemvoice_yes_n'/>
+			<use xlink:href='#systemvoice_yes_ov'/>
+		</g>
+		<!-- ボタン -->
+		<ui:button id='systemvoice_yes_opt' tabstop='true' x='698' y='601' width='238' height='55' on='#systemvoice_yes_check_normal' on_focus='#systemvoice_yes_check_focus' on_over='#systemvoice_yes_check_over' on_focusover='#systemvoice_yes_check_focusover' off='#systemvoice_yes_uncheck_normal' off_focus='#systemvoice_yes_uncheck_focus' off_over='#systemvoice_yes_uncheck_over' off_focusover='#systemvoice_yes_uncheck_focusover'/>
+	</g>
+	<!-- [option] fadebgm:yes:true -->
+	<g id='systemvoice_no'>
+		<!-- イメージ -->
+		<defs>
+			<g id='systemvoice_no_n'>
+			</g>
+			<g id='systemvoice_no_o'>
+			</g>
+			<g id='systemvoice_no_c'>
+			</g>
+			<g id='systemvoice_no_ov'>
+				<use xlink:href='#systemvoice_no_o'>
+					<animate attributeName='opacity' begin='0' dur='0.2' keyTimes='0;1' values='0;1' fill='freeze'/>
+				</use>
+			</g>
+			<g id='systemvoice_no_fc'>
+				<use xlink:href='#systemvoice_no_o'>
+					<animate attributeName='opacity' begin='0' dur='1' keyTimes='0;0.5;1' values='1;0;1' repeatDur='indefinite'/>
+				</use>
+			</g>
+		</defs>
+		<!-- yes(Check) -->
+		<g id='systemvoice_no_check_normal'>
+			<use xlink:href='#systemvoice_no_c'/>
+		</g>
+		<g id='systemvoice_no_check_over'>
+			<use xlink:href='#systemvoice_no_c'/>
+			<use xlink:href='#systemvoice_no_ov'/>
+		</g>
+		<g id='systemvoice_no_check_focus'>
+			<use xlink:href='#systemvoice_no_c'/>
+			<use xlink:href='#systemvoice_no_fc'/>
+		</g>
+		<g id='systemvoice_no_check_focusover'>
+			<use xlink:href='#systemvoice_no_c'/>
+			<use xlink:href='#systemvoice_no_ov'/>
+		</g>
+		<!-- yes(Uncheck) -->
+		<g id='systemvoice_no_uncheck_normal'>
+			<use xlink:href='#systemvoice_no_n'/>
+		</g>
+		<g id='systemvoice_no_uncheck_over'>
+			<use xlink:href='#systemvoice_no_n'/>
+			<use xlink:href='#systemvoice_no_ov'/>
+		</g>
+		<g id='systemvoice_no_uncheck_focus'>
+			<use xlink:href='#systemvoice_no_n'/>
+			<use xlink:href='#systemvoice_no_fc'/>
+		</g>
+		<g id='systemvoice_no_uncheck_focusover'>
+			<use xlink:href='#systemvoice_no_n'/>
+			<use xlink:href='#systemvoice_no_ov'/>
+		</g>
+		<!-- ボタン -->
+		<ui:button id='systemvoice_no_opt' tabstop='true' x='946' y='601' width='238' height='55' on='#systemvoice_no_check_normal' on_focus='#systemvoice_no_check_focus' on_over='#systemvoice_no_check_over' on_focusover='#systemvoice_no_check_focusover' off='#systemvoice_no_uncheck_normal' off_focus='#systemvoice_no_uncheck_focus' off_over='#systemvoice_no_uncheck_over' off_focusover='#systemvoice_no_uncheck_focusover'/>
+	</g>
+	<ui:custom id='moviepreview' x='975' y='514' width='140' height='79'/>
+	</g>
+</svg>

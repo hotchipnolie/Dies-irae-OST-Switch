@@ -1,0 +1,69 @@
+name: Build
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  dll:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Install the 32-bit Windows compiler
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends gcc-mingw-w64-i686
+          i686-w64-mingw32-gcc --version
+          i686-w64-mingw32-ld --version
+
+      - name: Build
+        working-directory: source
+        run: sh build.sh
+
+      - name: Check that it only uses basic Windows libraries
+        run: |
+          i686-w64-mingw32-objdump -p source/dinput8.dll | grep "DLL Name" | tee imports.txt
+          if grep -viE "KERNEL32.dll|msvcrt.dll" imports.txt; then
+            echo "::error::Unexpected library"
+            exit 1
+          fi
+
+      - name: Compare with the DLL in the repository
+        run: |
+          sha256sum source/dinput8.dll dinput8.dll
+          if cmp source/dinput8.dll dinput8.dll; then
+            echo "Identical to the DLL in the repository." >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo "::warning::The built DLL differs from the one in the repository. Either the source changed or the compiler version did."
+          fi
+
+      - uses: actions/upload-artifact@v7
+        with:
+          name: dinput8
+          path: source/dinput8.dll
+          if-no-files-found: error
+
+  pack:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Install numpy
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends python3-numpy
+
+      - name: Check that ost_switch.dat matches assets
+        run: /usr/bin/python3 tools/make_pack.py --check
+
+      - name: Rebuild it and compare byte for byte
+        run: |
+          cp ost_switch.dat shipped.dat
+          /usr/bin/python3 tools/make_pack.py
+          sha256sum shipped.dat ost_switch.dat
+          cmp shipped.dat ost_switch.dat
