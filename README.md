@@ -7,7 +7,6 @@ Switch between the visual novel's music and the anime's music while you play.
 - 12 anime-only songs added to the OST player
 - The music is already included in `ost_switch.dat`, so it works as soon as you install
 - Chinese buttons in the Chinese version
-- Fixes a bug in the game where a song from Extras kept playing over the menu music
 
 ## Works with
 
