@@ -22,7 +22,8 @@ Acta est Fabula was only tested with the Amantes amentes data files.
 ## Install
 
 1. Close the game.
-2. Copy `dinput8.dll` and `ost_switch.dat` into the game folder, next to the .exe you play.
+2. Get `dinput8.dll` and `ost_switch.dat` from Releases
+3. Copy `dinput8.dll` and `ost_switch.dat` into the game folder, next to the .exe you play.
    In Steam: right-click the game > Manage > Browse local files.
    That's it — the switch is ready to use.
 
